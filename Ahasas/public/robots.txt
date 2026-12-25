@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahasaconstructionventureslimited.com.ng/sitemap.xml
+Sitemap: https://www.ahasasconstructionventureslimited.com.ng/sitemap.xml
